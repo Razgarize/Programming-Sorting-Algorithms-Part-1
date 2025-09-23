@@ -14,4 +14,4 @@ main.o: main.cpp Selection\ Sort\ B.h
 	$(CC) $(CFLAGS) main.cpp -c
 
 clean:
-	rm -f *.o Selection\ Sort\ B.o Selection\ Sort\ B main.o
+	rm -f *.o Selection\ Sort\ B.o Selection\ Sort\ B.exe main.o
