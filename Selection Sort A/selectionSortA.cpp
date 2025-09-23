@@ -1,9 +1,9 @@
 #include <iostream>
 #include <vector>
 #include <cstdlib>
-#include "Selection Sort A.h"
+#include "selectionSortA.h"
 
-void SelectionSortA(std::vector<int> & ar){
+void selectionSortA(std::vector<int> & ar){
     for(long unsigned int i = 0; i < ar.size() - 1; i++){
         for(long unsigned int j = i+1; j < ar.size(); j++){
             if(ar[j] < ar[i]){

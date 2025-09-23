@@ -1,17 +1,17 @@
 CC = g++
 CFLAGS = -g -Wall -Wextra
 
-default: Merge\ Sort
+default: mergesort
 
-Merge\ Sort: Merge\ Sort.o Merge\ Sort.h main.o
-	$(CC) $(CFLAGS) Merge\ Sort.o main.o -o Merge\ Sort.exe
+mergesort: mergesort.o mergesort.h main.o
+	$(CC) $(CFLAGS) mergesort.o main.o -o mergesort.exe
 	rm *.o
 
-Merge\ Sort.o: Merge\ Sort.cpp Merge\ Sort.h
-	$(CC) $(CFLAGS) Merge\ Sort.cpp -c
+mergesort.o: mergesort.cpp mergesort.h
+	$(CC) $(CFLAGS) mergesort.cpp -c
 
-main.o: main.cpp Merge\ Sort.h
+main.o: main.cpp mergesort.h
 	$(CC) $(CFLAGS) main.cpp -c
 
 clean:
-	rm -f *.o Merge\ Sort.o Merge\ Sort.exe main.o
+	rm -f *.o mergesort.o mergesort.exe main.o

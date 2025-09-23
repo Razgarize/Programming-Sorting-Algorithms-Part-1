@@ -1,7 +1,7 @@
 #include <iostream>
 #include <vector>
 #include <cstdlib>
-#include "Selection Sort A.h"
+#include "selectionSortA.h"
 
 //TODO: Disable after finishing project
 void RandomGen(std::vector<int> & vector){
@@ -23,7 +23,7 @@ int main(){
     std::vector<int> vector(200);
     RandomGen(vector); //TODO: Disable after finishing project
     PrintVector(vector); //TODO: Disable after finishing project
-    SelectionSortA(vector);
+    selectionSortA(vector);
     std::cout << "After Sorting: " << std::endl;
     PrintVector(vector); //TODO: Disable after finishing project
 }

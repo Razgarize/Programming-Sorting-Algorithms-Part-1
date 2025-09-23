@@ -1,17 +1,17 @@
 CC = g++
 CFLAGS = -g -Wall -Wextra
 
-default: Selection\ Sort\ B
+default: selectionSortB
 
-Selection\ Sort\ B: Selection\ Sort\ B.o Selection\ Sort\ B.h main.o
-	$(CC) $(CFLAGS) Selection\ Sort\ B.o main.o -o Selection\ Sort\ B.exe
+selectionSortB: selectionSortB.o selectionSortB.h main.o
+	$(CC) $(CFLAGS) selectionSortB.o main.o -o selectionSortB.exe
 	rm *.o
 
-Selection\ Sort\ B.o: Selection\ Sort\ B.cpp Selection\ Sort\ B.h
-	$(CC) $(CFLAGS) Selection\ Sort\ B.cpp -c
+selectionSortB.o: selectionSortB.cpp selectionSortB.h
+	$(CC) $(CFLAGS) selectionSortB.cpp -c
 
-main.o: main.cpp Selection\ Sort\ B.h
+main.o: main.cpp selectionSortB.h
 	$(CC) $(CFLAGS) main.cpp -c
 
 clean:
-	rm -f *.o Selection\ Sort\ B.o Selection\ Sort\ B.exe main.o
+	rm -f *.o selectionSortB.o selectionSortB.exe main.o

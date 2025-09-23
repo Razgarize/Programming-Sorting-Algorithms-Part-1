@@ -1,1 +1,0 @@
-void SelectionSortA(std::vector<int> & ar);

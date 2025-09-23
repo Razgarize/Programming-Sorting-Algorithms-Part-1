@@ -1,10 +1,10 @@
 #include <iostream>
 #include <vector>
 #include <cstdlib>
-#include "Selection Sort B.h"
+#include "selectionSortB.h"
 
 
-void SelectionSortB(std::vector<int> & ar){
+void selectionSortB(std::vector<int> & ar){
     int indexj = 0;
     int temp = 0;
     for(long unsigned int i = 0; i < ar.size() - 1; i++){
