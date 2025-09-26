@@ -12,7 +12,6 @@ void RandomGen(std::vector<int> & vector){
 }
 
 
-//TODO: Disable after finishing project
 void PrintVector(std::vector<int> & vector){ 
     for(long unsigned int i = 0; i < vector.size(); i++){
         std::cout << vector[i] << " ";

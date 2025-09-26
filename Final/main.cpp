@@ -12,11 +12,10 @@ int main(){
     //PART 1: Generate a random vector of 100 integers.
     std::vector<int> vector(100);
     RandomGen(vector); 
-    //verify(vector, "RANDOM"); //TODO: DELETE THIS LINE AFTER ITS DONE.
 
     //PART 2: Sort the vector using selectionSortA.
     selectionSortA(vector); 
-    verify(vector, "selectionSortA"); //TODO: DELETE THIS LINE AFTER ITS DONE.
+    verify(vector, "selectionSortA");
 
     //PART 3: Print the sorted vector. (Print it with spaces between the numbers and a newline at the end so it fills a couple of lines rather than 100!).
     PrintVector(vector); 
@@ -28,7 +27,7 @@ int main(){
 
     //PART 5: Sort the vector using selectionSortB.
     selectionSortB(vector);
-    verify(vector, "selectionSortB"); //TODO: DELETE THIS LINE AFTER ITS DONE.
+    verify(vector, "selectionSortB");
 
     //PART 6: Print the sorted vector.
     PrintVector(vector);
@@ -40,7 +39,7 @@ int main(){
 
     //PART 8: Sort the vector using mergesort.
     mergesort(vector);
-    verify(vector, "mergesort"); //TODO: DELETE THIS LINE AFTER ITS DONE.
+    verify(vector, "mergesort");
 
     //PART 9: print the vector.
     PrintVector(vector);
@@ -52,7 +51,7 @@ int main(){
 
     //PART 11: sort the vector using quicksort.
     quicksort(vector);
-    verify(vector, "quicksort"); //TODO: DELETE THIS LINE AFTER ITS DONE.
+    verify(vector, "quicksort");
 
     //PART 12: print the vector.
     PrintVector(vector);
