@@ -81,14 +81,14 @@ std::vector<int> Merge(std::vector<int>& left, std::vector<int>& right)
 
 
 
-void mergesort(std::vector<int> & A){
-    if(A.size() <= 1){
+void mergesort(std::vector<int> & ar){
+    if(ar.size() <= 1){
         return;
     }
 
     //The following is a implimentation of merge sort I did from CSCI302.
-    std::vector<int> sorted = Merge_Sort(A);
-    A = sorted;
+    std::vector<int> sorted = Merge_Sort(ar);
+    ar = sorted;
 
     return;
 }
