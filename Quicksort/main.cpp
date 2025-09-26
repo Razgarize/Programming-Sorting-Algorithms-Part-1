@@ -11,5 +11,4 @@ int main(){
     verify(vector);
     std::cout << "After Sorting: " << std::endl;
     PrintVector(vector); //TODO: Disable after finishing project
-
 }
